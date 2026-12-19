@@ -1,10 +1,11 @@
 # 奶蛙桌宠 · 互动版
 
-[下载 Windows x64 便携版](https://github.com/mM513084743/NaiwaPet-Desktop/releases/latest/download/NaiwaPet-Windows-x64.zip) · 解压后运行
+> **仅供学习交流，禁止商用。** 请勿将本互动版用于付费分发、商业捆绑或广告推广。此声明适用于维护者有权限制的新增内容。第三方作品遵循各自许可，公开下载不代表已获得第三方授权。
 
-SHA-256 9F44D638C2079DDDC72338AB20666A3ABD675D450CE0B48B34CCB8142DFFC1E7
+[下载 Windows x64 便携版](https://github.com/mM513084743/NaiwaPet-Desktop/releases/latest/download/NaiwaPet-Windows-x64.zip) · [素材来源、作者与许可](#来源)
 
-Windows 10/11 x64，使用系统 .NET Framework 4.x 和 WPF。双击 `奶蛙互动版.exe` 即可，也可单独复制此文件。运行时不联网，设置保存在 `%LOCALAPPDATA%\MilkFrogPet\settings.json`。
+
+Windows 10/11 x64，使用系统 .NET Framework 4.x 和 WPF。双击 `dist/奶蛙互动版.exe` 即可，也可单独复制此文件。运行时不联网，设置保存在 `%LOCALAPPDATA%\MilkFrogPet\settings.json`。
 
 ## 互动
 
@@ -36,7 +37,23 @@ Windows 10/11 x64，使用系统 .NET Framework 4.x 和 WPF。双击 `奶蛙互�
 - 散步、拖拽和互动优先。关闭轮播、清空目录或没有可播放的图片时，自动恢复奶蛙。「暂停待机动作」也会暂停轮播。
 - 忽略损坏的文件，以及超过 32 MiB、2400 万像素或 1500 帧的单张图片。为了控制内存，大图和长动图按比例缩小显示。
 
+## 素材和构建
+
+[素材目录说明](assets/README.md) 列出了图片尺寸、语音格式和动作对应的源码。修改后在仓库目录运行以下命令。构建会自动打包素材，使用系统 C# 编译器，无须另备原版程序。
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1 -Test
+```
+
+`-Test` 先在独立设置目录静音检查所有帧、形态、声音、点击分区、伙伴、窗口和偏好保存。省略此参数只构建。构建产物在 `dist`，中间文件在 `build`。重新构建前请退出从这个目录启动的奶蛙。
+
 ## 来源
+
+- **互动版整理与维护** — [mM513084743](https://github.com/mM513084743)。本版加入独立头顶表情包、黄绿界面、位置锁定和甩动反馈。
+- **上游包装层作者** — [ZuiliangLiu](https://github.com/ZuiliangLiu)，项目 [naiwa-token-pet](https://github.com/ZuiliangLiu/naiwa-token-pet)。其 MIT 许可及版权声明原文见 [上游许可](LICENSE)。该许可不应被推定适用于全部素材和本版新增内容。
+- **原版桌宠与素材** — 奶氏桌宠（MilkFrog 10.30）。角色立绘（`assets/forms`）、待机与大笑帧（`assets/laugh`）、语音和音效（`assets/audio`）均来自下列发布包内嵌程序集。未能核实原版程序开发者、角色设计者、各动画及音频创作者的个人署名与再分发许可。相关权利归各自原作者或权利人所有。
+- **署名补充或权利反馈** — 请通过 [Issues](https://github.com/mM513084743/NaiwaPet-Desktop/issues) 提供对应文件名与可核实的原作链接，便于核对、补署名或移除。
+
 
 从 [ZuiliangLiu 的仓库](https://github.com/ZuiliangLiu/naiwa-token-pet) 精简。原 Git 仓库只含外层启动代码。互动代码由该仓库 [v1.0.0 发布包](https://github.com/ZuiliangLiu/naiwa-token-pet/releases/tag/v1.0.0) 中的 MilkFrog 10.30 内嵌程序集，经 ILSpy 9.1 还原并整理。保留原版互动，移除非桌宠模块，双击身体改为大笑。图片和音频直接取自同一程序集。
 
@@ -56,3 +73,4 @@ Windows 10/11 x64，使用系统 .NET Framework 4.x 和 WPF。双击 `奶蛙互�
 - [gil/shimeji-ee](https://github.com/gil/shimeji-ee) — 行为式桌宠、漫游与物理反馈。
 - [KurtVelasco/Desktop_Gremlin](https://github.com/KurtVelasco/Desktop_Gremlin) — WPF 透明桌宠实现。
 - [mmexile/nailong-pet](https://github.com/mmexile/nailong-pet) — 甩动、碰撞回弹和连续点击反馈。
+
