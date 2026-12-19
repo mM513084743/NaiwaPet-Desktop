@@ -70,6 +70,18 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1 -Test
 
 </details>
 
+## 参考项目与致谢
+
+感谢以下项目为桌宠的设计与实现提供思路。
+
+- [dcjaychou-design/NaiWaPet](https://github.com/dcjaychou-design/NaiWaPet) — 奶蛙桌宠的功能与交互设计。
+- [CHENGONGSHUO/Naiwa](https://github.com/CHENGONGSHUO/Naiwa) — 参考视频和 WinUI 3 播放示例。
+- [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat) — 托盘交互与桌面应用发布体验。
+- [liwenka1/bongo-cat-next](https://github.com/liwenka1/bongo-cat-next) — 动画资源与桌宠逻辑分层。
+- [gil/shimeji-ee](https://github.com/gil/shimeji-ee) — 行为式桌宠、漫游与物理反馈。
+- [KurtVelasco/Desktop_Gremlin](https://github.com/KurtVelasco/Desktop_Gremlin) — WPF 透明桌宠实现。
+- [mmexile/nailong-pet](https://github.com/mmexile/nailong-pet) — 甩动、碰撞回弹和连续点击反馈。
+
 ---
 
 **仅供学习交流，禁止商用。** 第三方内容遵循各自适用的许可条款。
